@@ -1,0 +1,792 @@
+{
+  "formato": "grafo-embebido-v1",
+  "nodos": [
+    {
+      "id": 1,
+      "etiquetas": [
+        "Zona"
+      ],
+      "propiedades": {
+        "nombre": "Centro"
+      }
+    },
+    {
+      "id": 2,
+      "etiquetas": [
+        "Zona"
+      ],
+      "propiedades": {
+        "nombre": "Este"
+      }
+    },
+    {
+      "id": 3,
+      "etiquetas": [
+        "Zona"
+      ],
+      "propiedades": {
+        "nombre": "Oeste"
+      }
+    },
+    {
+      "id": 4,
+      "etiquetas": [
+        "Zona"
+      ],
+      "propiedades": {
+        "nombre": "Norte"
+      }
+    },
+    {
+      "id": 5,
+      "etiquetas": [
+        "Zona"
+      ],
+      "propiedades": {
+        "nombre": "Colón"
+      }
+    },
+    {
+      "id": 6,
+      "etiquetas": [
+        "Zona"
+      ],
+      "propiedades": {
+        "nombre": "Chiriquí"
+      }
+    },
+    {
+      "id": 7,
+      "etiquetas": [
+        "Bodega"
+      ],
+      "propiedades": {
+        "nombre": "Bodega Central Tocumen",
+        "ciudad": "Panamá"
+      }
+    },
+    {
+      "id": 8,
+      "etiquetas": [
+        "Bodega"
+      ],
+      "propiedades": {
+        "nombre": "Bodega Oeste Arraiján",
+        "ciudad": "Arraiján"
+      }
+    },
+    {
+      "id": 9,
+      "etiquetas": [
+        "Bodega"
+      ],
+      "propiedades": {
+        "nombre": "Bodega Colón",
+        "ciudad": "Colón"
+      }
+    },
+    {
+      "id": 10,
+      "etiquetas": [
+        "Bodega"
+      ],
+      "propiedades": {
+        "nombre": "Bodega David",
+        "ciudad": "David"
+      }
+    },
+    {
+      "id": 11,
+      "etiquetas": [
+        "Cliente"
+      ],
+      "propiedades": {
+        "nombre": "Farmacias del Istmo"
+      }
+    },
+    {
+      "id": 12,
+      "etiquetas": [
+        "Cliente"
+      ],
+      "propiedades": {
+        "nombre": "TecnoHogar Panamá"
+      }
+    },
+    {
+      "id": 13,
+      "etiquetas": [
+        "Cliente"
+      ],
+      "propiedades": {
+        "nombre": "Distribuidora Litoral"
+      }
+    },
+    {
+      "id": 14,
+      "etiquetas": [
+        "Cliente"
+      ],
+      "propiedades": {
+        "nombre": "AgroExport Chiriquí"
+      }
+    },
+    {
+      "id": 15,
+      "etiquetas": [
+        "Cliente"
+      ],
+      "propiedades": {
+        "nombre": "Librería Central"
+      }
+    },
+    {
+      "id": 16,
+      "etiquetas": [
+        "Vehiculo"
+      ],
+      "propiedades": {
+        "placa": "M-101",
+        "tipo": "moto"
+      }
+    },
+    {
+      "id": 17,
+      "etiquetas": [
+        "Vehiculo"
+      ],
+      "propiedades": {
+        "placa": "F-201",
+        "tipo": "furgoneta"
+      }
+    },
+    {
+      "id": 18,
+      "etiquetas": [
+        "Vehiculo"
+      ],
+      "propiedades": {
+        "placa": "F-202",
+        "tipo": "furgoneta"
+      }
+    },
+    {
+      "id": 19,
+      "etiquetas": [
+        "Vehiculo"
+      ],
+      "propiedades": {
+        "placa": "C-301",
+        "tipo": "camión"
+      }
+    },
+    {
+      "id": 20,
+      "etiquetas": [
+        "Mensajero"
+      ],
+      "propiedades": {
+        "nombre": "Carlos Méndez"
+      }
+    },
+    {
+      "id": 21,
+      "etiquetas": [
+        "Mensajero"
+      ],
+      "propiedades": {
+        "nombre": "Ana Ríos"
+      }
+    },
+    {
+      "id": 22,
+      "etiquetas": [
+        "Mensajero"
+      ],
+      "propiedades": {
+        "nombre": "Luis Herrera"
+      }
+    },
+    {
+      "id": 23,
+      "etiquetas": [
+        "Mensajero"
+      ],
+      "propiedades": {
+        "nombre": "María Chen"
+      }
+    },
+    {
+      "id": 24,
+      "etiquetas": [
+        "Ruta"
+      ],
+      "propiedades": {
+        "codigo": "R-101"
+      }
+    },
+    {
+      "id": 25,
+      "etiquetas": [
+        "Ruta"
+      ],
+      "propiedades": {
+        "codigo": "R-102"
+      }
+    },
+    {
+      "id": 26,
+      "etiquetas": [
+        "Ruta"
+      ],
+      "propiedades": {
+        "codigo": "R-103"
+      }
+    },
+    {
+      "id": 27,
+      "etiquetas": [
+        "Ruta"
+      ],
+      "propiedades": {
+        "codigo": "R-104"
+      }
+    },
+    {
+      "id": 28,
+      "etiquetas": [
+        "Envio"
+      ],
+      "propiedades": {
+        "codigo": "ENV-001",
+        "estado": "en ruta"
+      }
+    },
+    {
+      "id": 29,
+      "etiquetas": [
+        "Envio"
+      ],
+      "propiedades": {
+        "codigo": "ENV-002",
+        "estado": "en ruta"
+      }
+    },
+    {
+      "id": 30,
+      "etiquetas": [
+        "Envio"
+      ],
+      "propiedades": {
+        "codigo": "ENV-003",
+        "estado": "en ruta"
+      }
+    },
+    {
+      "id": 31,
+      "etiquetas": [
+        "Envio"
+      ],
+      "propiedades": {
+        "codigo": "ENV-004",
+        "estado": "pendiente"
+      }
+    },
+    {
+      "id": 32,
+      "etiquetas": [
+        "Envio"
+      ],
+      "propiedades": {
+        "codigo": "ENV-005",
+        "estado": "en ruta"
+      }
+    },
+    {
+      "id": 33,
+      "etiquetas": [
+        "Envio"
+      ],
+      "propiedades": {
+        "codigo": "ENV-006",
+        "estado": "pendiente"
+      }
+    },
+    {
+      "id": 34,
+      "etiquetas": [
+        "Envio"
+      ],
+      "propiedades": {
+        "codigo": "ENV-007",
+        "estado": "en ruta"
+      }
+    },
+    {
+      "id": 35,
+      "etiquetas": [
+        "Incidente"
+      ],
+      "propiedades": {
+        "nombre": "Cierre vial en el Corredor Sur",
+        "gravedad": "alta"
+      }
+    },
+    {
+      "id": 36,
+      "etiquetas": [
+        "Incidente"
+      ],
+      "propiedades": {
+        "nombre": "Lluvia fuerte en Arraiján",
+        "gravedad": "media"
+      }
+    }
+  ],
+  "relaciones": [
+    {
+      "id": 1,
+      "origen": 20,
+      "destino": 16,
+      "tipo": "CONDUCE",
+      "propiedades": {}
+    },
+    {
+      "id": 2,
+      "origen": 20,
+      "destino": 1,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 3,
+      "origen": 20,
+      "destino": 2,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 4,
+      "origen": 21,
+      "destino": 17,
+      "tipo": "CONDUCE",
+      "propiedades": {}
+    },
+    {
+      "id": 5,
+      "origen": 21,
+      "destino": 1,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 6,
+      "origen": 21,
+      "destino": 3,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 7,
+      "origen": 21,
+      "destino": 4,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 8,
+      "origen": 22,
+      "destino": 18,
+      "tipo": "CONDUCE",
+      "propiedades": {}
+    },
+    {
+      "id": 9,
+      "origen": 22,
+      "destino": 3,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 10,
+      "origen": 22,
+      "destino": 4,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 11,
+      "origen": 23,
+      "destino": 19,
+      "tipo": "CONDUCE",
+      "propiedades": {}
+    },
+    {
+      "id": 12,
+      "origen": 23,
+      "destino": 5,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 13,
+      "origen": 23,
+      "destino": 6,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 14,
+      "origen": 23,
+      "destino": 2,
+      "tipo": "CONOCE",
+      "propiedades": {}
+    },
+    {
+      "id": 15,
+      "origen": 24,
+      "destino": 20,
+      "tipo": "ASIGNADA_A",
+      "propiedades": {}
+    },
+    {
+      "id": 16,
+      "origen": 24,
+      "destino": 1,
+      "tipo": "CUBRE",
+      "propiedades": {}
+    },
+    {
+      "id": 17,
+      "origen": 24,
+      "destino": 2,
+      "tipo": "CUBRE",
+      "propiedades": {}
+    },
+    {
+      "id": 18,
+      "origen": 25,
+      "destino": 21,
+      "tipo": "ASIGNADA_A",
+      "propiedades": {}
+    },
+    {
+      "id": 19,
+      "origen": 25,
+      "destino": 1,
+      "tipo": "CUBRE",
+      "propiedades": {}
+    },
+    {
+      "id": 20,
+      "origen": 25,
+      "destino": 3,
+      "tipo": "CUBRE",
+      "propiedades": {}
+    },
+    {
+      "id": 21,
+      "origen": 25,
+      "destino": 4,
+      "tipo": "CUBRE",
+      "propiedades": {}
+    },
+    {
+      "id": 22,
+      "origen": 26,
+      "destino": 22,
+      "tipo": "ASIGNADA_A",
+      "propiedades": {}
+    },
+    {
+      "id": 23,
+      "origen": 26,
+      "destino": 3,
+      "tipo": "CUBRE",
+      "propiedades": {}
+    },
+    {
+      "id": 24,
+      "origen": 26,
+      "destino": 4,
+      "tipo": "CUBRE",
+      "propiedades": {}
+    },
+    {
+      "id": 25,
+      "origen": 27,
+      "destino": 23,
+      "tipo": "ASIGNADA_A",
+      "propiedades": {}
+    },
+    {
+      "id": 26,
+      "origen": 27,
+      "destino": 5,
+      "tipo": "CUBRE",
+      "propiedades": {}
+    },
+    {
+      "id": 27,
+      "origen": 27,
+      "destino": 6,
+      "tipo": "CUBRE",
+      "propiedades": {}
+    },
+    {
+      "id": 28,
+      "origen": 28,
+      "destino": 11,
+      "tipo": "PERTENECE_A",
+      "propiedades": {}
+    },
+    {
+      "id": 29,
+      "origen": 28,
+      "destino": 24,
+      "tipo": "VA_EN",
+      "propiedades": {}
+    },
+    {
+      "id": 30,
+      "origen": 28,
+      "destino": 7,
+      "tipo": "SALE_DE",
+      "propiedades": {}
+    },
+    {
+      "id": 31,
+      "origen": 28,
+      "destino": 2,
+      "tipo": "CON_DESTINO_A",
+      "propiedades": {}
+    },
+    {
+      "id": 32,
+      "origen": 29,
+      "destino": 12,
+      "tipo": "PERTENECE_A",
+      "propiedades": {}
+    },
+    {
+      "id": 33,
+      "origen": 29,
+      "destino": 24,
+      "tipo": "VA_EN",
+      "propiedades": {}
+    },
+    {
+      "id": 34,
+      "origen": 29,
+      "destino": 7,
+      "tipo": "SALE_DE",
+      "propiedades": {}
+    },
+    {
+      "id": 35,
+      "origen": 29,
+      "destino": 1,
+      "tipo": "CON_DESTINO_A",
+      "propiedades": {}
+    },
+    {
+      "id": 36,
+      "origen": 30,
+      "destino": 11,
+      "tipo": "PERTENECE_A",
+      "propiedades": {}
+    },
+    {
+      "id": 37,
+      "origen": 30,
+      "destino": 25,
+      "tipo": "VA_EN",
+      "propiedades": {}
+    },
+    {
+      "id": 38,
+      "origen": 30,
+      "destino": 7,
+      "tipo": "SALE_DE",
+      "propiedades": {}
+    },
+    {
+      "id": 39,
+      "origen": 30,
+      "destino": 3,
+      "tipo": "CON_DESTINO_A",
+      "propiedades": {}
+    },
+    {
+      "id": 40,
+      "origen": 31,
+      "destino": 13,
+      "tipo": "PERTENECE_A",
+      "propiedades": {}
+    },
+    {
+      "id": 41,
+      "origen": 31,
+      "destino": 25,
+      "tipo": "VA_EN",
+      "propiedades": {}
+    },
+    {
+      "id": 42,
+      "origen": 31,
+      "destino": 8,
+      "tipo": "SALE_DE",
+      "propiedades": {}
+    },
+    {
+      "id": 43,
+      "origen": 31,
+      "destino": 4,
+      "tipo": "CON_DESTINO_A",
+      "propiedades": {}
+    },
+    {
+      "id": 44,
+      "origen": 32,
+      "destino": 14,
+      "tipo": "PERTENECE_A",
+      "propiedades": {}
+    },
+    {
+      "id": 45,
+      "origen": 32,
+      "destino": 27,
+      "tipo": "VA_EN",
+      "propiedades": {}
+    },
+    {
+      "id": 46,
+      "origen": 32,
+      "destino": 9,
+      "tipo": "SALE_DE",
+      "propiedades": {}
+    },
+    {
+      "id": 47,
+      "origen": 32,
+      "destino": 6,
+      "tipo": "CON_DESTINO_A",
+      "propiedades": {}
+    },
+    {
+      "id": 48,
+      "origen": 33,
+      "destino": 15,
+      "tipo": "PERTENECE_A",
+      "propiedades": {}
+    },
+    {
+      "id": 49,
+      "origen": 33,
+      "destino": 26,
+      "tipo": "VA_EN",
+      "propiedades": {}
+    },
+    {
+      "id": 50,
+      "origen": 33,
+      "destino": 8,
+      "tipo": "SALE_DE",
+      "propiedades": {}
+    },
+    {
+      "id": 51,
+      "origen": 33,
+      "destino": 3,
+      "tipo": "CON_DESTINO_A",
+      "propiedades": {}
+    },
+    {
+      "id": 52,
+      "origen": 34,
+      "destino": 12,
+      "tipo": "PERTENECE_A",
+      "propiedades": {}
+    },
+    {
+      "id": 53,
+      "origen": 34,
+      "destino": 27,
+      "tipo": "VA_EN",
+      "propiedades": {}
+    },
+    {
+      "id": 54,
+      "origen": 34,
+      "destino": 9,
+      "tipo": "SALE_DE",
+      "propiedades": {}
+    },
+    {
+      "id": 55,
+      "origen": 34,
+      "destino": 5,
+      "tipo": "CON_DESTINO_A",
+      "propiedades": {}
+    },
+    {
+      "id": 56,
+      "origen": 7,
+      "destino": 8,
+      "tipo": "CONECTA_CON",
+      "propiedades": {
+        "km": 28
+      }
+    },
+    {
+      "id": 57,
+      "origen": 7,
+      "destino": 9,
+      "tipo": "CONECTA_CON",
+      "propiedades": {
+        "km": 78
+      }
+    },
+    {
+      "id": 58,
+      "origen": 8,
+      "destino": 9,
+      "tipo": "CONECTA_CON",
+      "propiedades": {
+        "km": 95
+      }
+    },
+    {
+      "id": 59,
+      "origen": 7,
+      "destino": 10,
+      "tipo": "CONECTA_CON",
+      "propiedades": {
+        "km": 420
+      }
+    },
+    {
+      "id": 60,
+      "origen": 8,
+      "destino": 10,
+      "tipo": "CONECTA_CON",
+      "propiedades": {
+        "km": 445
+      }
+    },
+    {
+      "id": 61,
+      "origen": 35,
+      "destino": 24,
+      "tipo": "AFECTA_A",
+      "propiedades": {}
+    },
+    {
+      "id": 62,
+      "origen": 36,
+      "destino": 26,
+      "tipo": "AFECTA_A",
+      "propiedades": {}
+    }
+  ]
+}
