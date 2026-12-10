@@ -1,0 +1,67 @@
+=== PRUEBAS (python3 -m unittest discover) ===
+test_abrir_grafo_desde_almacen_guardado (test_adapter.TestAdapter.test_abrir_grafo_desde_almacen_guardado) ... ok
+test_abrir_grafo_sin_almacen_devuelve_grafo_vacio (test_adapter.TestAdapter.test_abrir_grafo_sin_almacen_devuelve_grafo_vacio) ... ok
+test_motor_local_forzado (test_adapter.TestAdapter.test_motor_local_forzado) ... ok
+test_cadena_envio_005 (test_consultas.TestConsultas.test_cadena_envio_005) ... ok
+test_cadena_envio_inexistente (test_consultas.TestConsultas.test_cadena_envio_inexistente) ... ok
+test_clientes_conectados_farmacias (test_consultas.TestConsultas.test_clientes_conectados_farmacias) ... ok
+test_conteos_del_grafo (test_consultas.TestConsultas.test_conteos_del_grafo) ... ok
+test_impacto_incidente_corredor_sur (test_consultas.TestConsultas.test_impacto_incidente_corredor_sur) ... ok
+test_impacto_incidente_inexistente (test_consultas.TestConsultas.test_impacto_incidente_inexistente) ... ok
+test_relevo_de_ana_rios (test_consultas.TestConsultas.test_relevo_de_ana_rios) ... ok
+test_relevo_sin_candidato (test_consultas.TestConsultas.test_relevo_sin_candidato) ... ok
+test_ruta_colon_david_pasa_por_central (test_consultas.TestConsultas.test_ruta_colon_david_pasa_por_central) ... ok
+test_ruta_directa_central_colon (test_consultas.TestConsultas.test_ruta_directa_central_colon) ... ok
+test_camino_inexistente (test_motor.TestMotorGrafo.test_camino_inexistente) ... ok
+test_camino_mas_corto (test_motor.TestMotorGrafo.test_camino_mas_corto) ... ok
+test_crear_y_buscar (test_motor.TestMotorGrafo.test_crear_y_buscar) ... ok
+test_persistencia_ida_y_vuelta (test_motor.TestMotorGrafo.test_persistencia_ida_y_vuelta) ... ok
+test_relacion_con_extremo_inexistente_falla (test_motor.TestMotorGrafo.test_relacion_con_extremo_inexistente_falla) ... ok
+test_vecinos_ambas_direcciones (test_motor.TestMotorGrafo.test_vecinos_ambas_direcciones) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.004s
+
+OK
+
+=== DEMO (python3 src/demo.py) ===
+====================================================================
+RutaConectada — contexto conectado para mensajería y envíos
+Equipo HACK-BLACKSITE · GlobalTrackExpress · Panamá
+Motor de grafos activo: local
+====================================================================
+
+Grafo construido: 36 nodos, 62 relaciones.
+Almacén persistente guardado en: /home/hatch/workspace/relate-neo4j/data/grafo.rl.json
+
+--- 1. Impacto de un incidente ---
+Pregunta: el Corredor Sur está cerrado, ¿a quién golpea?
+  ENV-001 (en ruta) de Farmacias del Istmo viaja en la ruta R-101 → hay que avisar a ese cliente.
+  ENV-002 (en ruta) de TecnoHogar Panamá viaja en la ruta R-101 → hay que avisar a ese cliente.
+
+--- 2. Relevo de un mensajero ---
+Pregunta: Ana Ríos no puede salir, ¿quién la releva en furgoneta?
+  Luis Herrera — conduce furgoneta y comparte las zonas Norte, Oeste.
+
+--- 3. Ruta más corta entre bodegas ---
+Pregunta: ¿cómo muevo carga de Colón a David con menos kilómetros?
+  Bodega Colón → Bodega Central Tocumen → Bodega David: 498 km en 2 tramos.
+
+--- 4. Clientes conectados ---
+Pregunta: ¿qué clientes comparten ruta con Farmacias del Istmo?
+  Distribuidora Litoral comparte la(s) ruta(s) R-102.
+  TecnoHogar Panamá comparte la(s) ruta(s) R-101.
+
+--- 5. Cadena completa de un envío ---
+Pregunta: ¿quién responde por el envío ENV-005, de punta a punta?
+  envio: ENV-005
+  estado: en ruta
+  cliente: AgroExport Chiriquí
+  ruta: R-104
+  mensajero: María Chen
+  vehiculo: C-301 (camión)
+  bodega: Bodega Colón
+  zona_destino: Chiriquí
+
+Demo terminada. El grafo quedó guardado y se puede reabrir
+desde data/grafo.rl.json sin reconstruirlo.
