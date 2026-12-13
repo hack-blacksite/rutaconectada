@@ -126,3 +126,8 @@ evidencia/             Salida real de la corrida de pruebas y demo
 Los datos de `data/semilla.json` son ficticios y fueron creados por el
 equipo para esta demostración; cualquier parecido con operaciones
 reales es ilustrativo.
+
+## Integración continua y seguridad
+
+- `.github/workflows/ci.yml` ejecuta las pruebas unitarias en cada push y pull request hacia `main`.
+- `.gitignore` excluye `.env`, claves y credenciales: este repositorio no contiene secretos y no deben versionarse.
