@@ -1,0 +1,32 @@
+# Secretos: nunca versionar
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema y editores
+.DS_Store
+.idea/
+.vscode/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
