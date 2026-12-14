@@ -27,7 +27,10 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
-from motor_grafo import MotorGrafo
+try:
+    from .motor_grafo import MotorGrafo
+except ImportError:  # direct script / tests adjusting sys.path
+    from motor_grafo import MotorGrafo
 
 # ----------------------------------------------------------------------
 # Ruta Relate real (Cypher). Se activa solo si el paquete está presente.

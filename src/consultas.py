@@ -8,7 +8,10 @@ Cypher equivalente que corre sobre Relate.
 
 from __future__ import annotations
 
-from motor_grafo import MotorGrafo
+try:
+    from .motor_grafo import MotorGrafo
+except ImportError:  # direct script / tests adjusting sys.path
+    from motor_grafo import MotorGrafo
 
 
 def _nombre(g: MotorGrafo, nodo_id: int, clave: str = "nombre") -> str:

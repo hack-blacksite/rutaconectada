@@ -19,7 +19,10 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from motor_grafo import MotorGrafo
+try:
+    from .motor_grafo import MotorGrafo
+except ImportError:  # direct script / tests adjusting sys.path
+    from motor_grafo import MotorGrafo
 
 
 def construir_grafo(semilla: dict) -> MotorGrafo:
